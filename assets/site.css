@@ -1,12 +1,19 @@
 :root {
     color-scheme: dark;
-    background: #101114;
-    color: #edf0ed;
+    background: #100919;
+    color: #faf2ff;
     font: 100%/1.5 system-ui, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 body, h1, p, figure, pre { margin: 0; }
+
+body {
+    background:
+        radial-gradient(ellipse at 82% 72%, #49216555, transparent 53%),
+        radial-gradient(ellipse at 16% 18%, #39206c66, transparent 48%),
+        #100919;
+}
 
 .orbit-field {
     position: fixed;
@@ -27,8 +34,11 @@ body, h1, p, figure, pre { margin: 0; }
     user-select: none;
 }
 
-.orbit-field .star-map { color: #555d60; }
-.orbit-field .orbit-map { color: #8ca797; }
+.orbit-field .star-map { color: #8865a5; }
+.orbit-field .orbit-map {
+    color: #ca8dff;
+    text-shadow: 0 0 .45em #bf6dff88;
+}
 
 .landing {
     position: relative;
@@ -59,46 +69,46 @@ h1 {
 }
 
 .brand-mark {
-    color: #a7cfb6;
+    color: #e0a6ff;
     font: .61em/1 ui-monospace, monospace;
     letter-spacing: 0;
 }
 
 .tagline {
     margin-top: clamp(.65rem, 2svh, 1.05rem);
-    color: #c4cac6;
+    color: #d9c9e6;
     font-size: clamp(.95rem, 2.7vw, 1.125rem);
     text-wrap: pretty;
 }
 
 .tagline a {
-    color: #b8dec5;
-    text-decoration-color: #779486;
+    color: #ebbcff;
+    text-decoration-color: #a56ac6;
     text-underline-offset: .2em;
 }
 
 .tagline a:hover { color: #fff; }
-a:focus-visible { outline: 2px solid #b8dec5; outline-offset: .25rem; border-radius: .2rem; }
+a:focus-visible { outline: 2px solid #ebbcff; outline-offset: .25rem; border-radius: .2rem; }
 
 .manifest {
     width: min(100%, 22rem);
-    border: 1px solid #495953;
+    border: 1px solid #64477c;
     border-radius: .4rem;
-    background: #161a1a;
-    box-shadow: 0 .7rem 2rem #08090977;
+    background: #191022;
+    box-shadow: 0 .7rem 2rem #08030f99;
     font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
 }
 
 figcaption {
     padding: .55rem 1rem;
-    border-bottom: 1px solid #343f3b;
-    color: #b7c9c0;
+    border-bottom: 1px solid #432c56;
+    color: #d9bce9;
     font-size: .875rem;
 }
 
 pre {
     padding: .75rem 1rem 1rem;
-    color: #a8b3af;
+    color: #c5afd2;
     font: inherit;
     font-size: .9375rem;
     line-height: 1.65;
