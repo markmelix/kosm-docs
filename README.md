@@ -1,9 +1,7 @@
 ## Kosm docs
 
-The Kosm landing page is a static Dioxus Web app. Its examples and architecture
-overview follow the [Kosm README](https://github.com/markmelix/kosm) and
-[Socrat pilot spec](https://github.com/markmelix/kosm/blob/main/specs/09-12-2026-socrat-pilot.md).
-The header artwork comes from the Kosm repository.
+The Kosm landing page is a static Dioxus Web app. The example manifest follows the [Kosm README](https://github.com/markmelix/kosm).
+The CSS planet mark takes its cue from the original Kosm header.
 
 ### Run locally
 
