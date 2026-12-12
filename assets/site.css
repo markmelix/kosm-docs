@@ -38,15 +38,22 @@ h1 {
 
 a:focus-visible { outline: 2px solid #fff; outline-offset: .3rem; }
 
+picture {
+    border-radius: .675rem;
+    box-shadow: 0 0 1.4rem #713ad8aa, 0 1rem 3rem #35107570;
+}
+
 .demo {
     display: block;
     width: min(40.5rem, calc(100vw - 1.8rem), 81svh);
     aspect-ratio: 760 / 570;
     height: auto;
-    border: 1px solid #eee1ff70;
+    mask-image:
+        linear-gradient(to right, transparent, #000 8px, #000 calc(100% - 8px), transparent),
+        linear-gradient(to bottom, transparent, #000 8px, #000 calc(100% - 8px), transparent);
+    mask-composite: intersect;
     border-radius: .675rem;
-    background: #180f2d;
-    box-shadow: 0 1.25rem 3.6rem #22096062;
+    background: #2d174b;
 }
 
 @media (max-height: 32rem) {
