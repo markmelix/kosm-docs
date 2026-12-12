@@ -6,5 +6,4 @@ publish = false
 license = "Apache-2.0"
 
 [dependencies]
-dioxus = { version = "0.7", default-features = false, features = ["web", "macro", "html", "launch", "mounted", "document"] }
-web-sys = { version = "0.3", features = ["Location"] }
+dioxus = { version = "0.7", default-features = false, features = ["web", "macro", "html", "launch"] }

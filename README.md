@@ -24,7 +24,7 @@ vhs demo/deploy.tape
 ```
 
 The tape replays the deploy output and makes a read-only request to the
-public Hello World service. It writes the video and poster to `assets/`.
+public Hello World service. It writes the GIF and poster to `assets/`.
 
 ### Deploy to Socrat
 
