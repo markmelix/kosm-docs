@@ -12,7 +12,7 @@ Set Height 570
 Set Padding 21
 Set LineHeight 1.15
 Set TypingSpeed 105ms
-Set Theme { "background": "#2d174b", "foreground": "#f0dcff", "cursor": "#e4a6ff", "black": "#2d174b", "red": "#ff9de1", "green": "#ecb6ff", "yellow": "#f7baff", "blue": "#bcacff", "magenta": "#e1a1ff", "cyan": "#d2bfff", "white": "#f0dcff", "brightBlack": "#9e76bd", "brightRed": "#ffb9e9", "brightGreen": "#f0caff", "brightYellow": "#ffd0f1", "brightBlue": "#d2c1ff", "brightMagenta": "#f1b6ff", "brightCyan": "#e6ceff", "brightWhite": "#fff3ff" }
+Set Theme { "background": "#180f2d", "foreground": "#f0e5ff", "cursor": "#dca9ff", "green": "#a6e3a1", "blue": "#c5b4ff", "cyan": "#8fdaef" }
 
 Hide
 Type@1ms "source demo/session.bash"
