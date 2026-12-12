@@ -1,7 +1,7 @@
 ## Kosm docs
 
 The Kosm landing page is a static Dioxus Web app. The example manifest follows the [Kosm README](https://github.com/markmelix/kosm).
-The CSS planet mark takes its cue from the original Kosm header.
+The ASCII background is drawn in Rust from three overlapping orbital tracks.
 
 ### Run locally
 
