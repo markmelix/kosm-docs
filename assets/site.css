@@ -1,134 +1,76 @@
 :root {
     color-scheme: dark;
-    background: #100919;
-    color: #faf2ff;
+    background: #6634e4;
+    color: #fff;
     font: 100%/1.5 system-ui, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-body, h1, p, figure, pre { margin: 0; }
+body, h1, p { margin: 0; }
 
 body {
     background:
-        radial-gradient(ellipse at 82% 72%, #49216555, transparent 53%),
-        radial-gradient(ellipse at 16% 18%, #39206c66, transparent 48%),
-        #100919;
-}
-
-.orbit-field {
-    position: fixed;
-    inset: 0;
-    overflow: hidden;
-    pointer-events: none;
-    mask-image: radial-gradient(ellipse at center, transparent 12%, #0009 40%, #000 68%);
-}
-
-.orbit-field pre {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: max-content;
-    padding: 0;
-    transform: translate(-50%, -50%);
-    font: clamp(9px, 1.22vw, 21px)/1 ui-monospace, "SFMono-Regular", Consolas, monospace;
-    user-select: none;
-}
-
-.orbit-field .star-map { color: #8865a5; }
-.orbit-field .orbit-map {
-    color: #ca8dff;
-    text-shadow: 0 0 .45em #bf6dff88;
+        radial-gradient(ellipse at 9% 92%, #ad4af0 0%, transparent 58%),
+        radial-gradient(ellipse at 92% 9%, #4f37d8 0%, transparent 68%),
+        linear-gradient(120deg, #913ce8, #6937e8 52%, #8d36e6);
 }
 
 .landing {
-    position: relative;
     min-height: 100svh;
     display: grid;
     place-content: center;
     justify-items: center;
-    gap: clamp(1.25rem, 5svh, 2.75rem);
-    padding: clamp(.85rem, 4svh, 2rem) 1rem;
+    gap: clamp(.85rem, 3.8svh, 2.2rem);
+    padding: clamp(.65rem, 3svh, 1.75rem) 1rem;
 }
 
 .intro { text-align: center; }
 
 h1 {
-    font-size: clamp(2.85rem, 10vw, 5.4rem);
+    font-family: "Nunito", "Arial Rounded MT Bold", system-ui, sans-serif;
+    font-size: clamp(3rem, 10vw, 6.25rem);
     font-weight: 720;
     letter-spacing: -.075em;
-    line-height: 1;
+    line-height: .96;
 }
 
-.brand {
-    display: inline-flex;
-    align-items: center;
-    gap: .22em;
-    padding-inline: .08em;
-    color: inherit;
-    text-decoration: none;
-}
-
-.brand-mark {
-    color: #e0a6ff;
-    font: .61em/1 ui-monospace, monospace;
-    letter-spacing: 0;
-}
+.brand { color: inherit; text-decoration: none; }
 
 .tagline {
-    margin-top: clamp(.65rem, 2svh, 1.05rem);
-    color: #d9c9e6;
+    margin-top: clamp(.55rem, 2svh, 1rem);
     font-size: clamp(.95rem, 2.7vw, 1.125rem);
     text-wrap: pretty;
 }
 
 .tagline a {
-    color: #ebbcff;
-    text-decoration-color: #a56ac6;
+    color: inherit;
+    text-decoration-color: #ffffff99;
     text-underline-offset: .2em;
 }
 
-.tagline a:hover { color: #fff; }
-a:focus-visible { outline: 2px solid #ebbcff; outline-offset: .25rem; border-radius: .2rem; }
+a:focus-visible, video:focus-visible { outline: 2px solid #fff; outline-offset: .3rem; }
 
-.manifest {
-    width: min(100%, 22rem);
-    border: 1px solid #64477c;
-    border-radius: .4rem;
-    background: #191022;
-    box-shadow: 0 .7rem 2rem #08030f99;
-    font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+.demo {
+    display: block;
+    width: min(45rem, calc(100vw - 2rem), 102svh);
+    aspect-ratio: 760 / 480;
+    border: 1px solid #eee1ff70;
+    border-radius: .75rem;
+    background: #180f2d;
+    box-shadow: 0 1.25rem 3.6rem #22096062;
 }
-
-figcaption {
-    padding: .55rem 1rem;
-    border-bottom: 1px solid #432c56;
-    color: #d9bce9;
-    font-size: .875rem;
-}
-
-pre {
-    padding: .75rem 1rem 1rem;
-    color: #c5afd2;
-    font: inherit;
-    font-size: .9375rem;
-    line-height: 1.65;
-}
-
-code { font: inherit; }
-.key { color: #b8d5ff; }
-.number { color: #ffce9d; }
-.section { color: #e3b4ff; font-weight: 600; }
-.string { color: #b9edb1; }
 
 @media (max-height: 32rem) {
-    h1 { font-size: clamp(2.65rem, 12svh, 4rem); }
-    pre { line-height: 1.45; }
+    h1 { font-size: clamp(2.4rem, 12svh, 4rem); }
 }
 
 @media (max-height: 28rem) and (min-width: 37rem) {
     .landing {
-        grid-template-columns: minmax(0, 27rem) minmax(13rem, 18rem);
+        grid-template-columns: minmax(0, 25rem) minmax(0, 34rem);
         align-items: center;
-        gap: clamp(1.25rem, 5vw, 3rem);
+        justify-content: center;
+        gap: clamp(1rem, 4vw, 3rem);
     }
+
+    .demo { width: min(100%, 140svh); }
 }
